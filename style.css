@@ -1,0 +1,61 @@
+:root {
+    --bg: linear-gradient(135deg, #0a2540, #1e90ff);
+    --accent: gold;
+    --text: #fff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Mountains of Christmas', cursive;
+    background: var(--bg);
+    color: var(--text);
+    text-align: center;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden {
+    display: none;
+}
+
+button {
+    padding: 14px 28px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1.1rem;
+    background: var(--accent);
+    box-shadow: 0 0 20px var(--accent);
+    cursor: pointer;
+}
+
+#tree-container {
+    width: 100vw;
+    height: 60vh;
+    position: relative;
+}
+
+canvas {
+    display: block;
+}
+
+.controls button {
+    margin: 6px;
+}
+
+.message {
+    max-width: 320px;
+    line-height: 1.6;
+}
+
+/* Mobile / iPad */
+@media (max-width: 768px) {
+    #tree-container {
+        height: 320px;
+    }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Christmas Card 🎄</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Three.js -->
+    <script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+</head>
+
+<body>
+
+    <audio id="music" src="jingle-bells.mp3" loop></audio>
+
+    <section id="home">
+        <h1>🎄 Merry Christmas 🎄</h1>
+        <p>กดเพื่อเปิดการ์ดอวยพร 💖</p>
+        <button onclick="enterCard()">เปิดการ์ด</button>
+    </section>
+
+    <section id="card" class="hidden">
+        <h1>🎁 สุขสันต์วันคริสต์มาสนะอ้วน 🎁</h1>
+        <p class="message">
+            ขอให้อ้วนมีความสุขมาก ๆ
+            สมหวังในทุกๆเรื่อง
+            เค้าคอยอยู่ข้างๆอ้วนเสมอนะ ❤️
+        </p>
+
+        <!-- Three.js -->
+        <div id="tree-container"></div>
+
+        <div class="controls">
+            <button onclick="setTreeColor('green')">🎄 เขียว</button>
+            <button onclick="setTreeColor('gold')">✨ ทอง</button>
+            <button onclick="setTreeColor('pink')">💖 ชมพู</button>
+        </div>
+    </section>
+
+    <canvas id="fireworks"></canvas>
+
+    <script src="tree.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
